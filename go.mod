@@ -1,6 +1,6 @@
 module github.com/whalebone/go-saml-sso
 
-go 1.22
+go 1.27.5
 
 require (
 	github.com/crewjam/saml v0.4.14
